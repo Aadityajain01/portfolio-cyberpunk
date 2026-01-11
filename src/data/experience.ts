@@ -38,24 +38,24 @@ export const experiences: Experience[] = [
       "Learned security best practices for auth systems",
     ],
   },
-  {
-    id: "3",
-    type: "Project",
-    title: "Hotel & Restaurant Booking Platform",
-    period: "2023 - 2024",
-    description:
-      "Developed a full-featured booking platform with multi-role support, real-time availability, and payment integration.",
-    highlights: [
-      "Built marketplace-style platform with vendor support",
-      "Implemented real-time availability with Socket.io",
-      "Integrated payment gateway with proper error handling",
-      "Designed scalable database schema for bookings",
-    ],
-  },
+  // {
+  //   id: "3",
+  //   type: "Project",
+  //   title: "Hotel & Restaurant Booking Platform",
+  //   period: "2023 - 2024",
+  //   description:
+  //     "Developed a full-featured booking platform with multi-role support, real-time availability, and payment integration.",
+  //   highlights: [
+  //     "Built marketplace-style platform with vendor support",
+  //     "Implemented real-time availability with Socket.io",
+  //     "Integrated payment gateway with proper error handling",
+  //     "Designed scalable database schema for bookings",
+  //   ],
+  // },
   {
     id: "4",
     type: "Project",
-    title: "Amateur NeetCode (DSA Platform)",
+    title: "Unicode (DSA Platform)",
     period: "2024",
     description:
       "Creating a dynamic DSA practice platform with AI-powered question generation and adaptive learning features.",

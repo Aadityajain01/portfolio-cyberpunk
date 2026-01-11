@@ -88,7 +88,7 @@ export const projects: Project[] = [
   {
     id: "2",
     slug: "amateur-neetcode",
-    title: "Amateur NeetCode (DSA Practice Platform)",
+    title: "Unicode (DSA Practice Platform)",
     type: "Full-stack learning platform",
     shortDescription:
       "Dynamic DSA practice platform with AI-powered question generation",
@@ -151,75 +151,75 @@ export const projects: Project[] = [
     ],
     image: "/projects/neetcode.jpg",
   },
-  {
-    id: "3",
-    slug: "hotel-booking",
-    title: "Hotel & Restaurant Booking Platform",
-    type: "Full-stack commercial platform",
-    shortDescription:
-      "Comprehensive booking system for hotels and restaurants with multi-role support",
-    description:
-      "A full-featured marketplace-style booking platform supporting customers, vendors (hotel/restaurant owners), and administrators. Enables real-time booking management with flexible pricing and availability controls.",
-    vision:
-      "Scalable marketplace-style booking system with admin control and vendor onboarding. Real-time availability management, dynamic pricing, and comprehensive analytics.",
-    problem:
-      "Small and medium-sized hotels and restaurants lack affordable, comprehensive booking solutions. Existing platforms charge high commissions and offer limited customization options for local businesses.",
-    features: [
-      "User booking flow with real-time availability",
-      "Vendor dashboard for managing listings and bookings",
-      "Admin moderation panel for platform oversight",
-      "Dynamic pricing and seasonal offers",
-      "Review and rating system",
-      "Payment integration with multiple providers",
-      "Notification system for booking updates",
-      "Analytics dashboard for vendors",
-    ],
-    techStack: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "MongoDB",
-      "Express.js",
-      "Stripe",
-      "Socket.io",
-      "Node.js",
-    ],
-    status: "Academic → Product-ready",
-    futureVision: "Real-world deployable startup MVP with advanced features like AI recommendations and predictive pricing.",
-    architecture: [
-      "Next.js frontend with server-side rendering",
-      "Express.js REST APIs for business logic",
-      "MongoDB with aggregation pipelines for analytics",
-      "Socket.io for real-time availability updates",
-      "Payment gateway integration with Stripe",
-      "CDN for media storage",
-    ],
-    challenges: [
-      "Managing real-time availability across multiple vendors",
-      "Designing a flexible pricing system with discounts",
-      "Implementing secure payment flows with proper error handling",
-      "Building scalable architecture for vendor growth",
-      "Handling concurrent bookings and conflict resolution",
-    ],
-    learnings: [
-      "Real-time application design with Socket.io",
-      "Payment gateway integration and security best practices",
-      "Multi-tenant architecture considerations",
-      "How to build vendor-focused admin panels",
-      "Data modeling for booking systems",
-    ],
-    currentStatus:
-      "Core functionality complete. Tested with sample vendors. Payment integration working. Ready for beta deployment with local businesses.",
-    futureImprovements: [
-      "Add AI-powered recommendations based on user preferences",
-      "Implement predictive pricing based on demand",
-      "Build mobile apps for customers and vendors",
-      "Add loyalty program and referral system",
-      "Integrate with travel booking platforms",
-      "Implement advanced analytics with ML insights",
-    ],
-    image: "/projects/hotel-booking.jpg",
-  },
+  // {
+  //   id: "3",
+  //   slug: "hotel-booking",
+  //   title: "Hotel & Restaurant Booking Platform",
+  //   type: "Full-stack commercial platform",
+  //   shortDescription:
+  //     "Comprehensive booking system for hotels and restaurants with multi-role support",
+  //   description:
+  //     "A full-featured marketplace-style booking platform supporting customers, vendors (hotel/restaurant owners), and administrators. Enables real-time booking management with flexible pricing and availability controls.",
+  //   vision:
+  //     "Scalable marketplace-style booking system with admin control and vendor onboarding. Real-time availability management, dynamic pricing, and comprehensive analytics.",
+  //   problem:
+  //     "Small and medium-sized hotels and restaurants lack affordable, comprehensive booking solutions. Existing platforms charge high commissions and offer limited customization options for local businesses.",
+  //   features: [
+  //     "User booking flow with real-time availability",
+  //     "Vendor dashboard for managing listings and bookings",
+  //     "Admin moderation panel for platform oversight",
+  //     "Dynamic pricing and seasonal offers",
+  //     "Review and rating system",
+  //     "Payment integration with multiple providers",
+  //     "Notification system for booking updates",
+  //     "Analytics dashboard for vendors",
+  //   ],
+  //   techStack: [
+  //     "Next.js",
+  //     "React",
+  //     "TypeScript",
+  //     "MongoDB",
+  //     "Express.js",
+  //     "Stripe",
+  //     "Socket.io",
+  //     "Node.js",
+  //   ],
+  //   status: "Academic → Product-ready",
+  //   futureVision: "Real-world deployable startup MVP with advanced features like AI recommendations and predictive pricing.",
+  //   architecture: [
+  //     "Next.js frontend with server-side rendering",
+  //     "Express.js REST APIs for business logic",
+  //     "MongoDB with aggregation pipelines for analytics",
+  //     "Socket.io for real-time availability updates",
+  //     "Payment gateway integration with Stripe",
+  //     "CDN for media storage",
+  //   ],
+  //   challenges: [
+  //     "Managing real-time availability across multiple vendors",
+  //     "Designing a flexible pricing system with discounts",
+  //     "Implementing secure payment flows with proper error handling",
+  //     "Building scalable architecture for vendor growth",
+  //     "Handling concurrent bookings and conflict resolution",
+  //   ],
+  //   learnings: [
+  //     "Real-time application design with Socket.io",
+  //     "Payment gateway integration and security best practices",
+  //     "Multi-tenant architecture considerations",
+  //     "How to build vendor-focused admin panels",
+  //     "Data modeling for booking systems",
+  //   ],
+  //   currentStatus:
+  //     "Core functionality complete. Tested with sample vendors. Payment integration working. Ready for beta deployment with local businesses.",
+  //   futureImprovements: [
+  //     "Add AI-powered recommendations based on user preferences",
+  //     "Implement predictive pricing based on demand",
+  //     "Build mobile apps for customers and vendors",
+  //     "Add loyalty program and referral system",
+  //     "Integrate with travel booking platforms",
+  //     "Implement advanced analytics with ML insights",
+  //   ],
+  //   image: "/projects/hotel-booking.jpg",
+  // },
   {
     id: "4",
     slug: "codelearn",
@@ -252,7 +252,7 @@ export const projects: Project[] = [
       "MDX",
       "Node.js",
     ],
-    status: "Active Development",
+    status: "Planned",
     futureVision:
       "Developer learning platform with AI project generation, adaptive learning paths, and industry-recognized certifications.",
     architecture: [

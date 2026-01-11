@@ -1,8 +1,8 @@
 export const aboutContent = {
   introduction:
-    "I'm a Full Stack Developer and System Builder focused on creating scalable web systems and real-world products. I believe in building things that work at scale, not just beautiful pages that work in demos.",
+    "Hey, I am Aaditya your Fullstack Friend 😀 Capable of building Scalable, Reliable Systems that serve you real BUCKS 💸 along with Life Long Friendship 🔗",
   thinking:
-    "I approach development as a system design problem. Every feature is part of a larger system, and every decision has ripple effects. I think about scalability from day one, not as an afterthought.",
+    "I approach development as a system design problem. Every feature is part of a larger system, and every decision has ripple effects. I prefer Copy-Pen old school thinking to build modern scalable projects",
   currentFocus: [
     {
       title: "Scalable Architecture",

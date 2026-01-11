@@ -45,10 +45,10 @@ export const siteConfig = {
 };
 
 export const contactInfo = {
-  email: "hello@aadityajain.dev",
-  github: "https://github.com/aadityajain",
-  linkedin: "https://linkedin.com/in/aadityajain",
-  twitter: "https://twitter.com/aadityajain",
+  email: "jaaditya832@gmail.com",
+  github: "https://github.com/Aadityajain01",
+  linkedin: "https://www.linkedin.com/in/aaditya-jain-0b619b264/",
+  twitter: "/",
   location: "India",
   availability: "Open to opportunities",
 };
@@ -56,22 +56,22 @@ export const contactInfo = {
 export const socialLinks = [
   {
     name: "GitHub",
-    url: "https://github.com/aadityajain",
+    url: "https://github.com/Aadityajain01",
     icon: "Github",
   },
   {
     name: "LinkedIn",
-    url: "https://linkedin.com/in/aadityajain",
+    url: "https://www.linkedin.com/in/aaditya-jain-0b619b264/",
     icon: "Linkedin",
   },
   {
     name: "Twitter",
-    url: "https://twitter.com/aadityajain",
+    url: "/",
     icon: "Twitter",
   },
   {
     name: "Email",
-    url: "mailto:hello@aadityajain.dev",
+    url: "mailto:jaaditya832@gmail.com",
     icon: "Mail",
   },
 ];

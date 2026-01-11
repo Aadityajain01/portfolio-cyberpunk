@@ -25,7 +25,7 @@ export default function SkillsPage() {
           </div>
         </div>
       </SectionWrapper>
-
+{/* 
       <SectionWrapper className="py-12">
         <div className="container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-6xl mx-auto">
@@ -51,7 +51,7 @@ export default function SkillsPage() {
             </div>
           </div>
         </div>
-      </SectionWrapper>
+      </SectionWrapper> */}
 
       {skillCategories.map((category, categoryIndex) => {
         const categorySkills = getSkillsByCategory(category);

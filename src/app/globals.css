@@ -44,79 +44,108 @@
 }
 
 :root {
-  /* Cyberpunk Base Settings: Sharp corners, sharp borders */
+  /* Cyberpunk Base Settings */
   --radius: 0rem;
   
-  /* Neon Palette (Defaulting to Dark aesthetics) */
-  --background: oklch(0.10 0 0); /* Almost black */
-  --foreground: oklch(0.985 0 0); /* White */
+  /* LIGHT MODE: "Solar Cyberpunk" / "High-Tech Lab" */
+  /* Instead of pure white, we use very light cool greys and silvers */
   
-  --card: oklch(0.12 0 0);
-  --card-foreground: oklch(0.985 0 0);
+  --background: oklch(0.92 0.01 200); /* Silver/Cool Grey (Not White) */
+  --foreground: oklch(0.20 0.05 260); /* Deep Industrial Blue-Grey Text */
   
-  --popover: oklch(0.10 0 0);
-  --popover-foreground: oklch(0.985 0 0);
+  --card: oklch(0.96 0.01 200);       /* Slightly lighter panel */
+  --card-foreground: oklch(0.20 0.05 260);
   
-  /* Primary: Neon Cyan */
-  --primary: oklch(0.72 0.18 200); 
-  --primary-foreground: oklch(0.10 0 0);
+  --popover: oklch(0.96 0.01 200);
+  --popover-foreground: oklch(0.20 0.05 260);
   
-  /* Secondary: Deep Purple/Blue */
-  --secondary: oklch(0.30 0.10 280);
-  --secondary-foreground: oklch(0.985 0 0);
+  /* Primary: Deep Electric Cyan (Darker than night mode for visibility on light) */
+  --primary: oklch(0.55 0.15 200); 
+  --primary-foreground: oklch(0.98 0 0); /* White text on the dark cyan button */
   
-  /* Muted: Dark Gray */
-  --muted: oklch(0.20 0 0);
-  --muted-foreground: oklch(0.60 0 0);
+  /* Secondary: Holographic Lavender */
+  --secondary: oklch(0.90 0.05 280);
+  --secondary-foreground: oklch(0.25 0.10 280);
   
-  /* Accent: Neon Pink/Magenta */
-  --accent: oklch(0.65 0.25 330);
-  --accent-foreground: oklch(0.985 0 0);
+  /* Muted: Tech Gray */
+  --muted: oklch(0.88 0.02 200);
+  --muted-foreground: oklch(0.45 0.05 260);
   
-  /* Destructive: Neon Red */
+  /* Accent: Deep Magenta */
+  --accent: oklch(0.60 0.20 330);
+  --accent-foreground: oklch(0.98 0 0);
+  
   --destructive: oklch(0.60 0.25 25);
   
-  --border: oklch(0.30 0 0);
-  --input: oklch(0.20 0 0);
-  --ring: oklch(0.72 0.18 200); /* Matches Primary */
+  /* Borders are crucial for Cyberpunk - visible mid-tone grey */
+  --border: oklch(0.75 0.05 200);
+  --input: oklch(0.85 0.02 200);
+  --ring: oklch(0.55 0.15 200);
   
-  /* Charts - Neon Spectrum */
-  --chart-1: oklch(0.72 0.18 200); /* Cyan */
-  --chart-2: oklch(0.65 0.25 330); /* Pink */
-  --chart-3: oklch(0.85 0.20 100); /* Yellow */
-  --chart-4: oklch(0.70 0.20 150); /* Green */
-  --chart-5: oklch(0.60 0.20 280); /* Purple */
+  /* Charts */
+  --chart-1: oklch(0.55 0.15 200);
+  --chart-2: oklch(0.60 0.20 330);
+  --chart-3: oklch(0.40 0.15 280);
+  --chart-4: oklch(0.50 0.15 150);
+  --chart-5: oklch(0.80 0.15 50);
   
-  --sidebar: oklch(0.12 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.72 0.18 200);
-  --sidebar-primary-foreground: oklch(0.10 0 0);
-  --sidebar-accent: oklch(0.20 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.30 0 0);
-  --sidebar-ring: oklch(0.72 0.18 200);
+  /* Sidebar Light Mode */
+  --sidebar: oklch(0.94 0.01 200);
+  --sidebar-foreground: oklch(0.20 0.05 260);
+  --sidebar-primary: oklch(0.55 0.15 200);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.88 0.02 200);
+  --sidebar-accent-foreground: oklch(0.20 0.05 260);
+  --sidebar-border: oklch(0.75 0.05 200);
+  --sidebar-ring: oklch(0.55 0.15 200);
 }
 
 .dark {
-  /* Ensure dark mode matches root exactly */
-  --background: oklch(0.05 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.10 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.10 0 0);
-  --popover-foreground: oklch(0.985 0 0);
+  /* DARK MODE: "Night City" / "Deep Void" */
+  /* Keeping your original deep aesthetic */
+  
+  --background: oklch(0.05 0.02 240); /* Deep Blue-Black */
+  --foreground: oklch(0.98 0 0);
+  
+  --card: oklch(0.10 0.03 240);
+  --card-foreground: oklch(0.98 0 0);
+  
+  --popover: oklch(0.08 0.03 240);
+  --popover-foreground: oklch(0.98 0 0);
+  
+  /* Primary: Neon Cyan (Brighter for dark mode) */
   --primary: oklch(0.72 0.18 200);
-  --primary-foreground: oklch(0.10 0 0);
-  --secondary: oklch(0.25 0.10 280);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.15 0 0);
+  --primary-foreground: oklch(0.05 0.02 240);
+  
+  --secondary: oklch(0.25 0.10 280); /* Deep Purple */
+  --secondary-foreground: oklch(0.98 0 0);
+  
+  --muted: oklch(0.15 0.02 240);
   --muted-foreground: oklch(0.65 0 0);
-  --accent: oklch(0.65 0.25 330);
-  --accent-foreground: oklch(0.985 0 0);
+  
+  --accent: oklch(0.65 0.25 330); /* Neon Pink */
+  --accent-foreground: oklch(0.98 0 0);
+  
   --destructive: oklch(0.60 0.25 25);
-  --border: oklch(0.30 0 0);
-  --input: oklch(0.20 0 0);
+  
+  --border: oklch(0.20 0.05 240);
+  --input: oklch(0.15 0.05 240);
   --ring: oklch(0.72 0.18 200);
+  
+  --chart-1: oklch(0.72 0.18 200);
+  --chart-2: oklch(0.65 0.25 330);
+  --chart-3: oklch(0.85 0.20 100);
+  --chart-4: oklch(0.70 0.20 150);
+  --chart-5: oklch(0.60 0.20 280);
+  
+  --sidebar: oklch(0.08 0.03 240);
+  --sidebar-foreground: oklch(0.98 0 0);
+  --sidebar-primary: oklch(0.72 0.18 200);
+  --sidebar-primary-foreground: oklch(0.05 0.02 240);
+  --sidebar-accent: oklch(0.25 0.10 280);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.20 0.05 240);
+  --sidebar-ring: oklch(0.72 0.18 200);
 }
 
 @layer base {
@@ -125,24 +154,30 @@
   }
   body {
     @apply bg-background text-foreground;
-    /* Cyberpunk Grid Background */
-    background-image: linear-gradient(rgba(115, 115, 115, 0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(115, 115, 115, 0.05) 1px, transparent 1px);
-    background-size: 40px 40px;
+    /* Cyberpunk Grid Background - Adapted for both modes */
+    background-image: linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-position: center top;
+    /* Make the grid very subtle */
+    background-image: linear-gradient(oklch(from var(--foreground) l c h / 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(from var(--foreground) l c h / 0.03) 1px, transparent 1px);
   }
 }
 
-/* Custom Utilities for Glitch effects and Neon Glows */
 @layer utilities {
-  .text-shadow-neon {
-    text-shadow: 0 0 5px var(--primary), 0 0 10px var(--primary);
+  .text-glow {
+    text-shadow: 0 0 10px var(--primary);
   }
+  /* In light mode, we might want a darker shadow or a colored one */
+  .dark .text-glow {
+    text-shadow: 0 0 10px var(--primary), 0 0 20px var(--primary);
+  }
+  
   .box-shadow-neon {
     box-shadow: 0 0 5px var(--primary), 0 0 10px var(--primary);
   }
-  .border-neon {
-    border-color: var(--primary);
-  }
+  
   .clip-path-slant {
     clip-path: polygon(0 0, 100% 0, 100% 85%, 95% 100%, 0 100%);
   }

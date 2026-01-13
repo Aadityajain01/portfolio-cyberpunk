@@ -42,7 +42,7 @@ const whatIDo = [
 
 export default function Home() {
   return (
-    <div className="min-h-screen font-mono selection:bg-primary selection:text-primary-foreground overflow-x-hidden">
+    <div className="min-h-screen font-mono selection:bg-primary selection:text-primary-foreground ">
       
       {/* Decorative Background Elements */}
       <div className="fixed top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-50 z-50"></div>
